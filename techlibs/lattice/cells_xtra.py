@@ -141,7 +141,7 @@ devices = [
         #Cell("ALU24B"),
         Cell("ALU54B"),
         #Cell("PRADD9A"),
-        #Cell("PRADD18A"),
+        Cell("PRADD18A"),
         #Cell("BCINRD"),
         #Cell("BCLVDSOB"),
         #Cell("INRDB"),
